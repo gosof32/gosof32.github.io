@@ -1,0 +1,4 @@
+address=0x23b978d74e73f77988e61558b4aa543ea19e957e
+nonce=028923f50eefcbf55e783aac3c3702a6
+chain=61999
+domain=gosof32.github.io
