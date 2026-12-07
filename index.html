@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Domain Proof — gosof32.github.io</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 640px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #1a1a1a; }
+  h1 { font-size: 1.6rem; }
+  code { background: #f0f0f0; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+  a { color: #0b5fff; }
+  .note { background: #fff8e1; border: 1px solid #f0d48a; border-radius: 8px; padding: 0.75rem 1rem; }
+</style>
+</head>
+<body>
+<h1>Domain Proof — live demo</h1>
+<p>This site is the verified demo for <strong>Domain Proof</strong>: a GenLayer
+Intelligent Contract that binds a wallet address to a web domain by consensus.
+Validators fetch the proof file on this domain themselves and must agree,
+byte for byte, on what it says.</p>
+<p>Proof file: <a href="/.well-known/genlayer-proof.txt"><code>/.well-known/genlayer-proof.txt</code></a></p>
+<p>Contract (Studionet, chain 61999):
+<a href="https://explorer-studio.genlayer.com/address/0xB086aa47e3c370C595E72474b001f7b5a4e4F71b"><code>0xB086aa47e3c370C595E72474b001f7b5a4e4F71b</code></a></p>
+<p>Try it in the dApp:
+<a href="https://domain-proof-dapp.vercel.app/">domain-proof-dapp.vercel.app</a>
+— claim a domain, publish the proof, verify.</p>
+<p>Source:
+<a href="https://github.com/gosof32/genlayer-domain-proof">contract repo</a> ·
+<a href="https://github.com/gosof32/domain-proof-dapp">dApp repo</a></p>
+<p class="note"><strong>Status:</strong> the proof file currently holds a placeholder
+nonce. It becomes a real binding only after the on-chain <code>claim()</code> for
+<code>gosof32.github.io</code> is published here and <code>verify()</code> returns
+<code>VERIFIED</code>. See the <a href="https://github.com/gosof32/gosof32.github.io">repo README</a> for the exact steps.</p>
+</body>
+</html>
